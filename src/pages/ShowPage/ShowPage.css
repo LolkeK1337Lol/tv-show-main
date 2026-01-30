@@ -1,0 +1,34 @@
+.show-details {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.show-details h2 {
+    font-size: 2rem;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.show-details img {
+    display: block;
+    max-width: 300px;
+    width: 100%;
+    border-radius: 8px;
+    margin: 0 auto 1rem;
+}
+
+.summary {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+.show-meta p {
+    margin: 0.3rem 0;
+    font-size: 0.95rem;
+}
